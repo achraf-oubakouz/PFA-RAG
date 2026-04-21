@@ -1,0 +1,92 @@
+Requête : changement climatique Pacifique tropical projections futures
+Méthode : 3.BM25
+
+=== RÉSUMÉ RÉCUPÉRÉ ===
+Mots-clés : Changement climatique, Pacifique Tropical, Modèles climatiques, Projections futures,
+Dynamique océan-atmosphère, Biais d’état moyen
+
+---
+
+Abstract
+This thesis explores the mechanisms shaping the spatial pattern of tropical Pacifi 122
+
+
+Analyse de la période historique : rôle du changement climatique et de la variabilité interne 5.1. Introduction
+
+
+Introduction
+
+Le Pacifique Tropical joue un rôle crucial dans le système climatique mondial, mais les projections
+de son évolution face au changement climatique présentent une diversité considérable entre les modèles. a fiabilité des projections
+climatiques futures dans le Pacifique Tropical. ans le changement climatique et de la variabilité interne dans
+l’évolution récente du Pacifique Tropical. Analyse de la période historique : rôle du changement climatique et de la variabilité interne
+
+leurs projections futures.
+
+=== CHUNKS SOURCES ===
+[#1 · score=1.0000]
+tout concentrée sur la réduction des incertitudes des projections de paramètres physiques, des résultats préliminaires indiquent également des projections plus
+convaincantes en ce qui concerne la biogéochimie et les écosystèmes de l’océan Pacifique Tropical.
+Mots-clés : Changement climatique, Pacifique Tropical, Modèles climatiques, Projections futures,
+Dynamique océan-atmosphère, Biais d’état moyen
+
+---
+
+Abstract
+This thesis explores the mechanisms shaping the spatial pattern of tropical Pacifi
+
+[#2 · score=0.9484]
+structure spatiale du réchauffement de surface . . . 122
+
+
+Analyse de la période historique : rôle du changement climatique et de la variabilité interne 5.1. Introduction
+
+
+Introduction
+
+Le Pacifique Tropical joue un rôle crucial dans le système climatique mondial, mais les projections
+de son évolution face au changement climatique présentent une diversité considérable entre les modèles.
+Cette divergence constitue une source majeure d’incertitude pour la compréhension des futures dynamiques clim
+
+[#3 · score=0.9215]
+a fiabilité des projections
+climatiques futures dans le Pacifique Tropical.
+
+---
+
+1.4. Objectifs de la thèse
+
+
+Objectifs de la thèse
+
+Le Pacifique Tropical occupe une place centrale dans le système climatique global en tant que principal moteur de la circulation de Walker, élément déterminant de la climatologie tropicale. Comprendre
+l’évolution future de cette région, dans un contexte de changement climatique anthropique, constitue un
+enjeu scientifique et sociétal majeur.
+Des progrès considérab
+
+[#4 · score=0.8940]
+ans le changement climatique et de la variabilité interne dans
+l’évolution récente du Pacifique Tropical. Cette analyse permettra également d’évaluer si les biais d’état
+moyen des modèles CMIP affectent leur représentation du réchauffement récent de manière similaire à
+
+---
+
+5.7. Analyse de la période historique : rôle du changement climatique et de la variabilité interne
+
+leurs projections futures. Pour analyser cette période récente, nous appliquons la méthodologie présentée
+dans la section 5.
+
+[#5 · score=0.8539]
+Pacifique Tropical.
+
+---
+
+2.5. Identification des mécanismes responsables de la structure du changement de SST :
+approche dynamique
+
+
+Simulations du changement climatique
+
+Les simulations de changement climatique (CC) utilisent les mêmes flux air-mer représentatifs du
+climat actuel que l’expérience CTL, auxquels sont ajoutées des perturbations représentant les modifications futures des flux de surface (chaleur, eau douce, quantité de mouvement) attribuables au forçage
+anthropique. Ces changement
