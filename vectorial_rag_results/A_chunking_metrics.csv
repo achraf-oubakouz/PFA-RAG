@@ -1,0 +1,8 @@
+Méthode,n_chunks,avg_len,std_len,vocab_density,score
+1.Fixed-size,799,499.3,11.8,0.0972,0.5415
+2.Sentences,784,505.3,196.3,0.0903,0.4286
+3.Paragraphs,588,654.3,913.5,0.0925,0.2462
+4.Semantic,1877,209.9,208.6,0.0902,0.247
+5.Sliding-Window,799,599.1,15.3,0.0814,0.533
+6.Recursive,952,416.6,68.8,0.09,0.4955
+7.Topic-Structure,427,922.5,1034.0,0.0903,0.2452
